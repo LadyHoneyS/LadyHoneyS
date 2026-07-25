@@ -3,6 +3,8 @@
 
 Mainly esp, but I understand eng
 
+Happily taken ♡ ILY SUBBY
+
 I´m an endosystem (Selectively social members, don't force interactions)
 
 Kinnies: 
