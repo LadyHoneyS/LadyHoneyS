@@ -1,5 +1,5 @@
 # Im working on this
-## BFI
+## BYI
 
 Mainly esp, but I understand eng
 
@@ -15,7 +15,7 @@ Kinnies:
 
 basic things (racism, homophobia, shed twt, etc..)
 
-Pro-shippers
+Darkshippers
 
 non-sharing yumeshippers
 
