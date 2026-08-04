@@ -9,7 +9,7 @@ I´m an endosystem (Selectively social members, don't force interactions)
 
 Kinnies: 
 
-<img width="1117" height="770" alt="image" src="https://github.com/user-attachments/assets/31a58bbb-9546-4954-8cd7-9036cafa96cf" />
+<img width="1118" height="771" alt="Captura de pantalla 2026-08-04 175724" src="https://github.com/user-attachments/assets/d755ead7-94b0-4a36-baa9-5b52865ac7c0" />
 
 ## DNI 
 
