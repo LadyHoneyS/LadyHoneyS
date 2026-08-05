@@ -1,33 +1,88 @@
-# Im working on this
-## BYI
+<!-- Banner -->
 
-Mainly esp, but I understand eng
+<p align="center">
+  <img width="736" height="259" alt="image" src="https://github.com/user-attachments/assets/98b5b578-4b61-4e99-b730-15cedd7b9c24" />
+</p>
 
-Happily taken ♡ ILY SUBBY
+<p align="center">
+<i>"Geniuses can't see themselves more objectively than us normies. Don't look down on the mind of an average person."</i>
+</p>
 
-I´m an endosystem (Selectively social members, don't force interactions)
 
-## DNI 
+<table width="100%">
+<tr>
 
-basic things (racism, homophobia, shed twt, etc..)
+<td width="65%" valign="top">
 
-Darkshippers
+## ☕ BYI
 
-non-sharing yumeshippers
+✦ Mainly **ESP**, but I understand **ENG**.<br>
+✦ Happily taken ♡ ILY SUBBY.<br>
+✦ Endosystem (selectively social members).<br>
+✦ Please don't force interactions.<br>
+✦ I may take some time to reply.<br>
+✦ I love talking about my interests.
 
-toxic ships haters (like shadowvanilla, subkit, ivandrew, etc...)
+</td>
 
--16
+<td width="35%" align="center">
 
-Emotionally dependent people (if you need me to text every day)
+<img width="614" height="601" alt="image" src="https://github.com/user-attachments/assets/ac6b175f-47ab-4d8f-8dc6-7945289c8546">
+<i>"Imperfections are what makes us... us."</i>
+</td>
 
-Dry texters
+</td>
 
-## A little more abt me
+</tr>
+</table>
 
-### My kinnies!
-<img width="1118" height="771" alt="Captura de pantalla 2026-08-04 175724" src="https://github.com/user-attachments/assets/d755ead7-94b0-4a36-baa9-5b52865ac7c0" />
+<table width="100%">
+<tr>
 
-### My enneagram!
-<img width="2000" height="1414" alt="Head" src="https://github.com/user-attachments/assets/523b2455-4c4f-4290-a2f8-80cb008dcec9" />
+<td width="35%" align="center">
+
+<img width="588" height="588" alt="image" src="https://github.com/user-attachments/assets/5e393d20-5833-4ad2-8950-8ec0b1be3bb6" />
+
+</td>
+
+<td width="65%" valign="top">
+
+## ☕ DNI
+
+✦ Basic DNI criteria.<br>
+✦ Darkshippers.<br>
+✦ Non-sharing yumeshippers.<br>
+✦ Toxic ship haters.<br>
+✦ Under 16.<br>
+✦ Emotionally dependent people (if you need me to text every day) <br>
+✦ Dry texters.
+
+</td>
+
+</tr>
+</table>
+
+<h2 align="center"> ✦ More About Me ✦ </h2>
+<p align="center">
+<h3 align="center"> My Kinnies </h3>
+
+<p align="center">
+  <img width="1118" height="771" alt="image" src="https://github.com/user-attachments/assets/0fe501cb-db55-4230-b50d-329c8a4d065f" />
+</p>
+
+<br>
+
+<p align="center">
+<h3 align="center"> My Enneagram </h3>
+
+<p align="center">
+  <img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/ea1e36e2-62e5-4851-83d1-7abcd46388fe" />
+</p>
+
+<br>
+
+<p align="center">
+   ⋆ ˚｡⋆୨୧˚ ✦ ˚୨୧⋆｡˚ ⋆
+</p>
+
 
