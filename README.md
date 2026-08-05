@@ -58,9 +58,13 @@
 ✦ Dry texters.
 
 </td>
-
 </tr>
 </table>
+
+<details>
+<summary>☕ More About Me</summary>
+
+<br>
 
 <h2 align="center"> ✦ More About Me ✦ </h2>
 <p align="center">
@@ -82,7 +86,8 @@
 <br>
 
 <p align="center">
-   ⋆ ˚｡⋆୨୧˚ ✦ ˚୨୧⋆｡˚ ⋆
-</p>
+ ⋆ ˚｡⋆୨୧˚ ✦ ˚୨୧⋆｡˚ ⋆
 
+</details>
+</p>
 
