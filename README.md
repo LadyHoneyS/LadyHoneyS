@@ -19,9 +19,7 @@
 ✦ Mainly **ESP**, but I understand **ENG**.<br>
 ✦ Happily taken ♡ ILY SUBBY.<br>
 ✦ Endosystem (selectively social members).<br>
-✦ Please don't force interactions.<br>
 ✦ I may take some time to reply.<br>
-✦ I love talking about my interests.
 
 </td>
 
